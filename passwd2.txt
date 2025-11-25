@@ -1,0 +1,20 @@
+frank:38Iq6.OjyuByo:501:501:Frank Wagstaff:/home/frank:/bin/bash
+hugo:6Vjgdbot4Cfrk:502:502:Hugo Z. Hackenbush:/home/hugo:/bin/zsh
+lionel:8PSJdwsMFJVLk:503:503:Lionel Q. Devereaux:/home/lionel:/bin/dash
+bob:G.Qf.7GOCGz6g:504:504:Bob Roland:/home/bob:/bin/bash
+harry:VzERQaq49O5cY:505:505:Harry Binelli:/home/harry:/bin/bash
+sam:Hqe49YKLkfrBM:506:506:Sam Grunion:/home/sam:/bin/bash
+ronald:9bkawd8ipWX1s:507:507:Ronald Kornblow:/home/ronald:/bin/bash
+wolf:bVvawrG9gZaAs:508:508:Wolf J. Flywheel:/home/wolf:/bin/zsh
+emile:F/WPgyNbc4QLw:509:509:Emile J. Keck:/home/emile:/bin/zsh
+sammy:AkMkD6C9ehG2A:510:510:Sammy Brown:/home/sammy:/bin/zsh
+emily:9dl130A1Cver6:511:511:Emily Upjohn:/home/emily:/bin/bash
+suzanna:u6KbbjSnswqJI:512:512:Suzanna Dukesbury:/home/suzanna:/bin/csh
+geoffrey:FCDK7Rc5kM0SE:513:513:Geoffrey T. Spaulding:/home/geoffrey:/bin/bash
+arabella:7X6Zp0UDu1yF2:514:514:Arabella Rittenhouse:/home/arabella:/bin/zsh
+faker:drgcELnB.xqGc:515:515:Faker Englund:/home/faker:/bin/bash
+joe:FP6YeHBol9xIM:516:516:Joe Panello:/home/joe:/bin/ksh
+rusty:Qsj3M4NhMxIf.:517:517:Rusty Panello:/home/rusty:/bin/bash
+emmanuel:S2CwLz3JcKmyc:518:518:Emmanuel Ravelli:/home/emmanuel:/bin/bash
+rufus:7PejfYf7z5Fis:519:519:Rufus T. Firefly:/home/rufus:/bin/bash
+horatio:4jK82DL1IYeqI:520:520:Horatio Jamison:/home/horatio:/bin/bash
